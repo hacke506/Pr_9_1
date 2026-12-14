@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Практическая работа 15</string>
+    <string name="_9">Голов больше (например, 9)</string>
+    <string name="filtr">Фильтр</string>
+    <string name="json">Добавить и собрать JSON</string>
+    <string name="athlete_team_hint">Команда (оставьте пустым для null)</string>
+
+    <string name="athlete_sort">А-Я</string>
+    <string name="athlete_form_title">Добавить спортсмена:</string>
+    <string name="athlete_name_hint">Фамилия и имя</string>
+    <string name="athlete_goals_hint">Количество голов</string>
+    <string name="athlete_city_hint">Город команды (необязательно)</string>
+    <string name="athlete_row">%1$s | Голов: %2$d | Команда: %3$s | Позиций: %4$d</string>
+    <string name="athlete_no_team">Без команды</string>
+    <string name="athlete_stats">Максимум голов: %1$d — %2$s</string>
+    <string name="athlete_stats_empty">Нет данных для расчёта максимума.</string>
+    <string name="athlete_filter_all">Без фильтра. Спортсменов: %1$d</string>
+    <string name="athlete_filter_result">Голов больше %1$d. Показано: %2$d из %3$d</string>
+    <string name="athlete_filter_error">Введите целое число.</string>
+    <string name="athlete_name_error">Введите фамилию и имя.</string>
+    <string name="athlete_goals_error">Введите целое неотрицательное число.</string>
+    <string name="athlete_team_error">Введите название команды или очистите поле города.</string>
+    <string name="athlete_id_error">Не удалось назначить номер спортсмену.</string>
+    <string name="athlete_load_error">Не удалось прочитать данные спортсменов из JSON.</string>
+
+    <string name="athlete_search_hint">Поиск по фамилии и имени</string>
+    <string name="athlete_match_count">Показано: %1$d из %2$d</string>
+    <string name="athlete_developer_open">Режим разработчика</string>
+    <string name="athlete_developer_close">Закрыть режим</string>
+    <string name="athlete_json_editor">Редактор JSON</string>
+    <string name="athlete_save">Сохранить данные</string>
+    <string name="athlete_loading">Загрузка данных…</string>
+    <string name="athlete_saving">Сохранение…</string>
+    <string name="athlete_saved">Данные сохранены на устройстве.</string>
+    <string name="athlete_invalid_json">Проверьте структуру JSON. У каждого спортсмена должны быть уникальный ID, имя и неотрицательное число голов.</string>
+    <string name="athlete_save_error">Не удалось сохранить данные. Повторите попытку.</string>
+    <string name="athlete_discard_prompt">Закрыть редактор и сбросить несохранённые изменения JSON?</string>
+    <string name="athlete_discard">Сбросить изменения</string>
+</resources>

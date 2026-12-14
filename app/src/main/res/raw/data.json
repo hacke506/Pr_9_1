@@ -1,0 +1,17 @@
+{
+  "athletes": [
+    {"id": 1, "name": "Фёдоров Игорь", "goals": 14, "captain": false,
+      "team": {"title": "Динамо", "city": "Москва"},
+      "positions": ["нападающий"]},
+    {"id": 2, "name": "Лебедев Артём", "goals": 9, "captain": true,
+      "team": {"title": "Спартак", "city": "Москва"},
+      "positions": ["защитник", "капитан"]},
+    {"id": 3, "name": "Назаров Сергей", "goals": 21, "captain": false,
+      "team": {"title": "Зенит", "city": "Санкт-Петербург"},
+      "positions": ["нападающий", "полузащитник"]},
+    {"id": 4, "name": "Волков Максим", "goals": 5, "captain": false,
+      "team": null,
+      "positions": ["вратарь"]}
+  ],
+  "total": 4
+}
